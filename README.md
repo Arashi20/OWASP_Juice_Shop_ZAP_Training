@@ -1,4 +1,3 @@
-```markdown
 # OWASP Juice Shop — ZAP Scan Evidence
 
 This repository contains a small hands-on lab showing how to run OWASP Juice Shop (an intentionally vulnerable web application) and OWASP ZAP (a proxy & scanner) to learn basic web security testing. The repo contains scan artifacts and a documented finding used for learning / portfolio purposes.
@@ -44,5 +43,3 @@ Suggested improvements (future work)
 - Reproduce logs with live streaming to produce a tight request/response ↔ server log correlation snippet (currently saved as full logs).
 - Add automatic sanitization script for evidence files.
 - Add a small GitHub Actions workflow that validates repo layout or runs a basic linter.
-
-```
