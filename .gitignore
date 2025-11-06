@@ -1,0 +1,20 @@
+/node_modules/
+dist/
+build/
+.vscode/
+.env
+.env.local
+.env.*.local
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.idea/
+*.log
+*.session
+*.key
+*.crt
+/reports/*.pdf
+/evidence/*.session
+# If you want to keep ZAP session files out of the repo, uncomment:
+# *.session
